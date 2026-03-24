@@ -15,7 +15,6 @@ for i in range(len(v)):
         ans.append(taste)
         t += 1
 
-
 ans.sort(reverse = True)
 
 res = 0
